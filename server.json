@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.bestagent-ai/privacy-tor-onion",
+  "title": "Privacy Tor Onion MCP",
+  "description": "Search verified onion sites, check publisher addresses and find public pages indexed over Tor.",
+  "version": "1.0.0",
+  "websiteUrl": "https://bestagent-ai.com/mcp-servers/privacy-tor-onion",
+  "repository": {
+    "url": "https://github.com/vchernega/privacy-tor-onion-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://bestagent-ai.com/assets/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bestagent-ai.com/privacy-mcp/mcp"
+    }
+  ]
+}
