@@ -1,4 +1,6 @@
 # Privacy Tor Onion MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vchernega-privacy-tor-onion-mcp-0cf119f0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vchernega-privacy-tor-onion-mcp-0cf119f0)
+
 
 Search publisher-verified onion addresses and public pages indexed over Tor. Use the [web search](https://bestagent-ai.com/privacy-mcp/search) or connect an assistant to the hosted service.
 
